@@ -89,6 +89,7 @@ jobs:
     uses: lfreleng-actions/docs-workflows/.github/workflows/docs-build.yaml@5f1fe437d74f02bb66428d93fd9a4a2b92c8bacb  # v0.4.7
     with:
       mode: 'verify'
+      rtd_enabled: false  # REHEARSAL: no RTD_TOKEN here
       # A patchset builds from the change ref rather than the branch.
       repository: ${{ inputs.TARGET_REPO }}
       gerrit_refspec: ${{ inputs.GERRIT_REFSPEC }}
